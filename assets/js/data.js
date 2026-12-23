@@ -1,11 +1,11 @@
 /* ============================================================
-   GEORGES ASIS FARM: website content.
+   SIS FARM: website content.
    Edit this file to change prices, contacts, hours, status or photos.
    Fields ending in _sw are the Kiswahili version shown when a visitor
    switches the language. Other Kiswahili text is in assets/js/i18n.js.
    ============================================================ */
 window.FARM = {
-  name: "Georges Asis Farm",
+  name: "SIS FARM",
   tagline: "Inclusive Greenhouse Seedling Propagation Enterprise",
   location: "Kapkatet, Kericho County",
   landmark: "near Chematich Primary School",
@@ -22,7 +22,7 @@ window.FARM = {
   phoneDisplay: "0712 358 810",
   email: "mcmitey@gmail.com",
 
-  // Leave empty to hide. Example: "https://www.tiktok.com/@georgesasisfarm"
+  // Leave empty to hide. Example: "https://www.tiktok.com/@asisfarm"
   social: { tiktok: "", facebook: "", instagram: "" },
 
   // Opening hours for collecting seedlings
