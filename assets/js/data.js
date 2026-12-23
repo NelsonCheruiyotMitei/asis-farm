@@ -1,11 +1,11 @@
 /* ============================================================
-   SIS FARM: website content.
+   ASIS FARM: website content.
    Edit this file to change prices, contacts, hours, status or photos.
    Fields ending in _sw are the Kiswahili version shown when a visitor
    switches the language. Other Kiswahili text is in assets/js/i18n.js.
    ============================================================ */
 window.FARM = {
-  name: "SIS FARM",
+  name: "ASIS FARM",
   tagline: "Inclusive Greenhouse Seedling Propagation Enterprise",
   location: "Kapkatet, Kericho County",
   landmark: "near Chematich Primary School",
@@ -18,8 +18,8 @@ window.FARM = {
   whatsapp: "254723400665",
   whatsappDisplay: "0723 400 665",
   contactPerson: "Nelson Cheruiyot Mitei",
-  phone: "+254712358810",
-  phoneDisplay: "0712 358 810",
+  phone: "0723 400 665",
+  phoneDisplay: "0723 400 665",
   email: "mcmitey@gmail.com",
 
   // Leave empty to hide. Example: "https://www.tiktok.com/@asisfarm"
