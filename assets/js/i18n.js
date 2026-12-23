@@ -13,7 +13,7 @@ window.FARM_SW = {
   navCta: "Agiza",
 
   // Hero
-  h1: "Miche yenye afya na nguvu kutoka Georges Asis Farm<span class=\"h1-loc\">📍 Kapkatet, Kaunti ya Kericho</span>",
+  h1: "Miche yenye afya na nguvu kutoka Asis Farm<span class=\"h1-loc\">📍 Kapkatet, Kaunti ya Kericho</span>",
   lead: "Miche ya <b>kabichi</b>, <b>sukuma wiki</b> na <b>hoho</b> iliyokuzwa ndani ya greenhouse hapa Kapkatet, kwa wakulima, vikundi, maduka ya pembejeo na taasisi.",
   ctaCalc: "Hesabu oda yangu",
   ctaWa: "Agiza kupitia WhatsApp",
@@ -87,12 +87,12 @@ window.FARM_SW = {
   footTag: "Biashara Jumuishi ya Kukuza Miche ndani ya Greenhouse",
 
   // WhatsApp messages
-  waHello: "Habari Georges Asis Farm, ningependa kuagiza miche mapema.",
+  waHello: "Habari Asis Farm, ningependa kuagiza miche mapema.",
   waTotalLine: "Jumla: miche {n}, {sum}",
   waName: "Jina",
   waPlace: "Mahali",
   waConfirm: "Tafadhali thibitisha upatikanaji na tarehe ya kuchukua. Nitalipa kupitia M-Pesa Paybill {paybill}, Akaunti {account} baada ya uthibitisho. Asante.",
-  waPartner: "Habari Georges Asis Farm, sisi ni shirika linalovutiwa na ushirikiano (miche kwa wingi kwa vikundi / mafunzo / maonyesho ya bidhaa). Tunaweza kuzungumza?",
+  waPartner: "Habari Asis Farm, sisi ni shirika linalovutiwa na ushirikiano (miche kwa wingi kwa vikundi / mafunzo / maonyesho ya bidhaa). Tunaweza kuzungumza?",
 
   // Language button
   langOther: "English",
