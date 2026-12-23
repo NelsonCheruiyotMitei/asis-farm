@@ -1,4 +1,4 @@
-/* Georges Asis Farm: site behaviour. Content lives in data.js, Kiswahili text in i18n.js */
+/* Asis Farm: site behaviour. Content lives in data.js, Kiswahili text in i18n.js */
 (() => {
   const F = window.FARM, SW = window.FARM_SW || {};
   const $ = (s, el = document) => el.querySelector(s);
@@ -19,10 +19,10 @@
   Object.assign(EN, {
     pillSoon: "Launching soon · Pre-booking open", pillLive: "Seedlings available now", perSeedShort: "/ seedling",
     perSeed: "per seedling", addOrder: "Add to my order", copy: "Copy", copied: "Copied", call: "Call",
-    waHello: "Hello Georges Asis Farm, I would like to pre-book seedlings.", waTotalLine: "Total: {n} seedlings, {sum}",
+    waHello: "Hello Asis Farm, I would like to pre-book seedlings.", waTotalLine: "Total: {n} seedlings, {sum}",
     waName: "Name", waPlace: "Location",
     waConfirm: "Please confirm availability and the collection date. I will pay via M-Pesa Paybill {paybill}, Account {account} after confirmation. Thank you.",
-    waPartner: "Hello Georges Asis Farm, we are an organisation interested in a partnership (bulk seedlings for groups / training / product demonstration). Can we discuss?",
+    waPartner: "Hello Asis Farm, we are an organisation interested in a partnership (bulk seedlings for groups / training / product demonstration). Can we discuss?",
     langOther: "Kiswahili", langOtherShort: "SW", langAria: "Badilisha lugha iwe Kiswahili"
   });
   const t = k => (isSw() && SW[k] != null ? SW[k] : EN[k] ?? k);
